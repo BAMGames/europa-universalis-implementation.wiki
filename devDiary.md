@@ -1,0 +1,26 @@
+# Developer Diary
+
+It looks like a development diary, it smells like a development diary, it tastes like a development diary but it is not a development diary.
+
+## 2014/03/17
+
+Creation of the repositories on github.
+Initialization of the arborescence.
+
+## 2014/03/19
+
+Integration of the [Unfolding API](http://unfoldingmaps.org/) with the Europa Universalis an acquaintance has made (based on the same technology as Google Map or OpenStreetMap).
+After dosing a couple times my acquaintance website, implementation of a caching system for the map.
+Parsing of the postscript file used for the Europa Universalis Map to generate in-game borders.
+
+## 2014/03/22
+
+The Unfolding API has the bad habit of drawing everything, even when not needed (ie not in screen). Implementation of my Marker class which draw only if it is visible on screen.
+Addition of a color mode (by pressing C key) to draw provinces in color.
+
+## 2014/03/23
+
+Implementation of MultiPolygon and military rounds tiles in the parsing of the postscript file.
+Implementation of the province selection.
+Implementation of the new Unfolding API to have the interior rings (enclave) feature. Rewriting of the selection behavior to consider the interior rings.
+Addition of the zoom provinces in the Europe Map.
