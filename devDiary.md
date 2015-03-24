@@ -28,8 +28,8 @@ Addition of the zoom provinces in the Europe Map.
 ## 2014/03/24
 
 Generation of the neighbours for each province.  
-Integration of an overview static map.
-Displaying an information panel with the neighbours informations.
+Integration of an overview static map.  
+Displaying an information panel with the neighbours informations.  
 
 ## TODO List
 
