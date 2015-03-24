@@ -25,12 +25,14 @@ Implementation of the province selection.
 Implementation of the new Unfolding API to have the interior rings (enclave) feature. Rewriting of the selection behavior to consider the interior rings.  
 Addition of the zoom provinces in the Europe Map.  
 
+## 2014/03/24
 
-
+Generation of the neighbours for each province.  
+Integration of an overview static map.
 
 ## TODO List
 
-Generation of the neighbours for each province.  
+Utilization of the neighbours for each province.  
 Parsing of the ROTW Map.  
 Manipulation of counters on the map.  
 Implementation of a server-side.  
