@@ -24,3 +24,21 @@ Implementation of MultiPolygon and military rounds tiles in the parsing of the p
 Implementation of the province selection.
 Implementation of the new Unfolding API to have the interior rings (enclave) feature. Rewriting of the selection behavior to consider the interior rings.
 Addition of the zoom provinces in the Europe Map.
+
+
+
+
+## TODO List
+
+Generation of the neighbours for each province.
+Parsing of the ROTW Map.
+Manipulation of counters on the map.
+Implementation of a server-side.
+Implementation of a chat system.
+Implementation of diffs to be spread to connected clients.
+Implementation of economical sheets.
+Implementation of economical events.
+Implementation of battles.
+Implementation of sieges.
+Implementation of political events.
+Implementation of peaces.
