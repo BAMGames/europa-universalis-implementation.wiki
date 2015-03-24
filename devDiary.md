@@ -29,10 +29,10 @@ Addition of the zoom provinces in the Europe Map.
 
 Generation of the neighbours for each province.  
 Integration of an overview static map.
+Displaying an information panel with the neighbours informations.
 
 ## TODO List
 
-Utilization of the neighbours for each province.  
 Parsing of the ROTW Map.  
 Manipulation of counters on the map.  
 Implementation of a server-side.  
