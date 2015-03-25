@@ -33,8 +33,8 @@ Displaying an information panel with the neighbours informations.
 
 ## 2014/03/25
 
-Suppression of multiple clone borders.
-Displaying of a counter and moving it trough the Information panel.
+Suppression of multiple clone borders.  
+Displaying of a counter and moving it trough the Information panel.  
 
 ## TODO List
 
