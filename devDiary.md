@@ -31,10 +31,15 @@ Generation of the neighbours for each province.
 Integration of an overview static map.  
 Displaying an information panel with the neighbours informations.  
 
+## 2014/03/25
+
+Suppression of multiple clone borders.
+Displaying of a counter and moving it trough the Information panel.
+
 ## TODO List
 
 Parsing of the ROTW Map.  
-Manipulation of counters on the map.  
+Manipulation of counters on the map (in progress).  
 Implementation of a server-side.  
 Implementation of a chat system.  
 Implementation of diffs to be spread to connected clients.  
