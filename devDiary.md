@@ -35,6 +35,7 @@ Displaying an information panel with the neighbours informations.
 
 Suppression of multiple clone borders.  
 Displaying of a counter and moving it trough the Information panel.  
+Implementation of hovering counters on the map to display them properly when they are stacked.  
 
 ## TODO List
 
