@@ -41,6 +41,7 @@ Implementation of hovering counters on the map to display them properly when the
 
 Management of stacks instead of counters on a province.  
 Display of multiple stacks on a single province.  
+Drag&Drop of a stack on a neighbouring province.  
 
 ## TODO List
 
