@@ -43,6 +43,10 @@ Management of stacks instead of counters on a province.
 Display of multiple stacks on a single province.  
 Drag&Drop of a stack on a neighbouring province.  
 
+## 2015/03/27
+
+Only VOs.  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
