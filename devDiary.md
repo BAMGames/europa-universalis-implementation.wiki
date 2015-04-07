@@ -47,7 +47,7 @@ Drag&Drop of a stack on a neighboring province.
 
 Only VOs.  
 
-## 2015/04/07
+## 2015/04/07 (and past week, wanted to commit a functional server side)
 
 Implementation of a web application.  
 Integration of CXF for the SOAP Web Services.  
