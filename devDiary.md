@@ -27,9 +27,9 @@ Addition of the zoom provinces in the Europe Map.
 
 ## 2015/03/24
 
-Generation of the neighbours for each province.  
+Generation of the neighbors for each province.  
 Integration of an overview static map.  
-Displaying an information panel with the neighbours informations.  
+Displaying an information panel with the neighbors informations.  
 
 ## 2015/03/25
 
@@ -41,20 +41,27 @@ Implementation of hovering counters on the map to display them properly when the
 
 Management of stacks instead of counters on a province.  
 Display of multiple stacks on a single province.  
-Drag&Drop of a stack on a neighbouring province.  
+Drag&Drop of a stack on a neighboring province.  
 
 ## 2015/03/27
 
 Only VOs.  
 
+## 2015/04/07
+
+Implementation of a web application.  
+Integration of CXF for the SOAP Web Services.  
+Initialization of the entities for the database for existing VOs.  
+Implementation of a mapping layer for existing VOs.  
+Integration of flyway for database updates.  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
 Manipulation of counters on the map (in progress).  
-Implementation of a server-side.  
 Implementation of a chat system.  
 Implementation of diffs to be spread to connected clients.  
-Implementation of economical sheets.  
+Implementation of economical sheets (in progress).  
 Implementation of economical events.  
 Implementation of battles.  
 Implementation of sieges.  
