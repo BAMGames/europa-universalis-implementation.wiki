@@ -55,6 +55,15 @@ Initialization of the entities for the database for existing VOs.
 Implementation of a mapping layer for existing VOs.  
 Integration of flyway for database updates.  
 
+## 2015/04/10
+
+Addition of borders server side.  
+Drag&Drop works on MultiProvince now.  
+Provinces in the zoom panel of the european map have now priority in drawing purpose.  
+Contextual Menu on a province.  
+InfoView now displays the stacks of the selected province.  
+Drag&Drop in the infoView to manage the stacks.  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
