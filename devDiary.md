@@ -64,6 +64,11 @@ Contextual Menu on a province.
 InfoView now displays the stacks of the selected province.  
 Drag&Drop in the infoView to manage the stacks.  
 
+## 2015/04/11
+
+Refactoring of mouse handlers.  
+Addition of a contextual menu in the InfoView to disband counters.  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
