@@ -73,6 +73,7 @@ Addition of a contextual menu in the InfoView to disband counters.
 
 Refactoring of Contextual Menu in component.  
 Addition of hover behavior in Contextual Menu.  
+Cosmetics addition to the Contextual Menu.  
 
 ## TODO List
 
