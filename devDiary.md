@@ -69,6 +69,11 @@ Drag&Drop in the infoView to manage the stacks.
 Refactoring of mouse handlers.  
 Addition of a contextual menu in the InfoView to disband counters.  
 
+## 2015/04/12
+
+Refactoring of Contextual Menu in component.  
+Addition of hover behavior in Contextual Menu.  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
@@ -81,3 +86,4 @@ Implementation of battles.
 Implementation of sieges.  
 Implementation of political events.  
 Implementation of peaces.  
+Dehover/select/... object when a new one is hovered/selected/...  
