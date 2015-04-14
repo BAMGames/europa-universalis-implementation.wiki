@@ -76,6 +76,11 @@ Addition of hover behavior in Contextual Menu.
 Cosmetics addition to the Contextual Menu.  
 Addition of submenu in Contextual Menu.  
 
+## 2015/04/14
+
+Fix hover issue on counters.  
+Resize the counters on the map (fits in a box now).  
+
 ## TODO List
 
 Parsing of the ROTW Map.  
