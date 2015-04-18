@@ -90,8 +90,7 @@ Addition of a contextual menu on a stack (in main map and in info panel).
 Addition of the neighbourood in the province contextual menu for debugging purpose.  
 
 ## TODO List
-
-Manipulation of counters on the map (in progress).  
+ 
 Implementation of a chat system.  
 Implementation of diffs to be spread to connected clients.  
 Implementation of economical sheets (in progress).  
