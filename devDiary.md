@@ -100,4 +100,5 @@ Implementation of battles.
 Implementation of sieges.  
 Implementation of political events.  
 Implementation of peaces.  
+Internationalization.  
 Dehover/select/... object when a new one is hovered/selected/...  
