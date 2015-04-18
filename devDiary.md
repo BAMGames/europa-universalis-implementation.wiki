@@ -81,9 +81,14 @@ Addition of submenu in Contextual Menu.
 Fix hover issue on counters.  
 Resize the counters on the map (fits in a box now).  
 
+## 2015/04/18
+
+Integration of a new version of the map (provider and input files).  
+Integration of the rotw map.  
+Addition of the terrain in the geo.json file.  
+
 ## TODO List
 
-Parsing of the ROTW Map.  
 Manipulation of counters on the map (in progress).  
 Implementation of a chat system.  
 Implementation of diffs to be spread to connected clients.  
