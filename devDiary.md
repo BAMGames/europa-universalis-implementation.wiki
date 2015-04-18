@@ -86,6 +86,8 @@ Resize the counters on the map (fits in a box now).
 Integration of a new version of the map (provider and input files).  
 Integration of the rotw map.  
 Addition of the terrain in the geo.json file.  
+Addition of a contextual menu on a stack (in main map and in info panel).  
+Addition of the neighbourood in the province contextual menu for debugging purpose.  
 
 ## TODO List
 
