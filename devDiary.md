@@ -107,6 +107,11 @@ Jaxb instructions so that it can handle the abstract province.
 The loadGame web service is now plugged on the client.  
 Having fun with lambda expressions.  
 
+## 2015/04/24
+
+Internationalization.  
+
+
 ## TODO List
  
 Implementation of a chat system.  
@@ -117,5 +122,4 @@ Implementation of battles.
 Implementation of sieges.  
 Implementation of political events.  
 Implementation of peaces.  
-Internationalization.  
 Dehover/select/... object when a new one is hovered/selected/...  
