@@ -89,6 +89,24 @@ Addition of the terrain in the geo.json file.
 Addition of a contextual menu on a stack (in main map and in info panel).  
 Addition of the neighbourood in the province contextual menu for debugging purpose.  
 
+## 2015/04/21
+
+Flyway scripts for datas.  
+Integration of PApplet in JavaFX.  
+Refactor of Drag&Drop and Hover so that it works better in JavaFX.  
+
+## 2015/04/22
+
+Bug fix on jaxb xml parsing in the web service process.  
+Spring integration of the client side.  
+
+## 2015/04/23
+
+Provinces are now mapped in the back tier.  
+Jaxb instructions so that it can handle the abstract province.  
+The loadGame web service is now plugged on the client.  
+Having fun with lambda expressions.  
+
 ## TODO List
  
 Implementation of a chat system.  
