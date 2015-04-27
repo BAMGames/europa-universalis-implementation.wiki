@@ -111,6 +111,10 @@ Having fun with lambda expressions.
 
 Internationalization.  
 
+## 2015/04/27
+
+Implementation of diffs for modification services.  
+Addition of the moveStack and the updageGame methods to the game service.  
 
 ## TODO List
  
