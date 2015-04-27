@@ -115,6 +115,7 @@ Internationalization.
 
 Implementation of diffs for modification services.  
 Addition of the moveStack and the updageGame methods to the game service.  
+Addition of the createCounter method to the game admin service.  
 
 ## TODO List
  
