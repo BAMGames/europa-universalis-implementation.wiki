@@ -9,3 +9,5 @@ The rules have been rewritten and can be found [here](http://old.bamgames.org/Eu
 
 [[Download|download]]
 
+[[Technical issues|technical]]
+
