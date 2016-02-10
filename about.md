@@ -1,3 +1,3 @@
 Some stuffs around this repository and the authors
 
-[[Developer diary|devDiary]]
+[[Developer diary|about/devDiary]]
