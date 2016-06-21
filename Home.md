@@ -7,9 +7,9 @@ This software consist of a heavy client application (in Java FX) that relies on 
 
 [[About|about]]
 
-[[Installation|install]]
-
 [[Download|download]]
+
+[[Installation|install]]
 
 [[Technical issues|technical]]
 
