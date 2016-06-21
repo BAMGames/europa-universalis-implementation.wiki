@@ -1,1 +1,1 @@
-The client will be available on bintray soon !  
+Clone
