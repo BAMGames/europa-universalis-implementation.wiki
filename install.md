@@ -1,3 +1,1 @@
-
-
-The client is available on bintray.  
+The client will be available on bintray soon !  
