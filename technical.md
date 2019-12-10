@@ -6,6 +6,16 @@ If you want to test the web services with soap UI, you may have somme issue with
 
 Release process
 
+To deploy snapshots, the only thing needed is to have a maven .settings.xml file containing the credentials for bintray OSS Jcenter:
+
+`    <server>`
+      `<id>artifactory</id>`
+      `<username>mkl</username>`
+      `<password>API_KEY</password>`
+    `</server>`
+  `</servers>`
+where API_KEY is the Api key in the bintray account settings.
+
 To release the project, you need to have a public key recognized by github.
 If you have not, please see [Github documentation](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 Once it is done, you can release the project using the maven release plugin as follows:
