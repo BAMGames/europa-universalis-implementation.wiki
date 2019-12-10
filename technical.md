@@ -2,4 +2,14 @@ This part describe all the materials needed to use the eu code in a developper a
 
 First of all, you can develop you own client since the server part is accessible via Web Services (SOAP).
 For an exhaustive list of web services, go [[here|webServices]].  
-If you want to test the web services with soap UI, you may have somme issue with the resquest which is xs:anyType. For this, go [[here|technical/euSoapUI]].  
+If you want to test the web services with soap UI, you may have somme issue with the resquest which is xs:anyType. For this, go [[here|technical/euSoapUI]]
+
+Release process
+
+To release the project, you need to have a public key recognized by github.
+If you have not, please see [Github documentation](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+Once it is done, you can release the project using the maven release plugin as follows:
+
+`mvn release:prepare -DreleaseVersion=1.0.0 -Dtag=1.0.0 -DdevelopmentVersion=1.0.1-SNAPSHOT
+
+mvn release:perform`
