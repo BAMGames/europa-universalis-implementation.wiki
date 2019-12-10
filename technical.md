@@ -27,18 +27,30 @@ Once it is done, you can release the project using the maven release plugin as f
 If, for any reason (and there can be quite a lot), the release plugin fails, then process with the manual release:
 
 `mvn versions:set -DnewVersion=1.0.0 -DprocessAllModules -DgenerateBackupPoms=false`
+
 `mvn clean install`
+
 `git add .`
+
 `git commit -m 'Preparation of release'`
+
 `git push`
+
 
 `git tag -a 1.0.0 -m "Version 1.0.0"`
+
 `git push origin 1.0.0`
 
+
 `mvn versions:set -DnewVersion=1.0.1-SNAPSHOT -DprocessAllModules -DgenerateBackupPoms=false`
+
 `git add .`
+
 `git commit -m 'End of release'`
+
 `git push`
 
+
 `git checkout 1.0.0`
+
 `mvn clean deploy`
