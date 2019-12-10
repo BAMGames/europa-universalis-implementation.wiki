@@ -54,3 +54,9 @@ If, for any reason (and there can be quite a lot), the release plugin fails, the
 `git checkout 1.0.0`
 
 `mvn clean deploy`
+
+If the release fails in the middle of the process, here are the way to remove a tag (locally and remotely):
+
+`git tag -d 1.0.0`
+
+`git push origin :refs/tags/1.0.0`
