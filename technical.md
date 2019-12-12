@@ -60,3 +60,9 @@ If the release fails in the middle of the process, here are the way to remove a 
 `git tag -d 1.0.0`
 
 `git push origin :refs/tags/1.0.0`
+
+
+
+
+
+[[Install and configure Openshift|openshift]]
