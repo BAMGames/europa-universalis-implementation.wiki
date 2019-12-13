@@ -13,3 +13,9 @@ Then forward your local port (here 6666 but can be anything):
 `oc port-forward mysql-1-id 6666:3306 &`
 
 Now, you can query the database using localhost as host, 6666 as port, eu as database, eu as login and password as password.
+
+To install a tomcat with the webapp on it, run the following command:
+
+`oc new-app --name=eu-bg jboss-webserver50-tomcat9-openshift:1.2~https://github.com/BAMGames/europa-universalis-configuration.git -e MYSQL_USER=eu -e MYSQL_PASSWORD=password -e MYSQL_DATABASE=eu`
+
+By the way, if you want to deploy on openshift a war with a datasource configured, just fork the 'europa-universalis-configuration' git project and put your war in the deployments folder. Database credentials are obviously in the command line.
