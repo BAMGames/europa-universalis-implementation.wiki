@@ -10,7 +10,7 @@ The database can only be queried from your pods. To be able to query it from you
 
 Then forward your local port (here 6666 but can be anything):
 
-`oc port-forward mysql-1-id 6666:3306 &`
+` oc port-forward mysql-2-lckvq 6666:3306 &`
 
 Now, you can query the database using localhost as host, 6666 as port, eu as database, eu as login and password as password.
 
@@ -24,3 +24,9 @@ And to make the webapp accessible, run :
 
 
 By the way, if you want to deploy on openshift a war with a datasource configured, just fork the 'europa-universalis-configuration' git project and put your war in the deployments folder. Database credentials are obviously in the command line.
+
+
+Update the application
+
+To update the application, just put the new war in the europa-universalis-configuration git project and push it.
+Then start a build on the build configuration eu-bg.
