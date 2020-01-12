@@ -26,7 +26,7 @@ Once it is done, you can release the project using the maven release plugin as f
 
 If, for any reason (and there can be quite a lot), the release plugin fails, then process with the manual release:
 
-`mvn versions:set -DnewVersion=1.0.0 -DprocessAllModules -DgenerateBackupPoms=false`
+`mvn versions:set -DnewVersion=1.0.2 -DprocessAllModules -DgenerateBackupPoms=false`
 
 `mvn clean install`
 
@@ -37,12 +37,12 @@ If, for any reason (and there can be quite a lot), the release plugin fails, the
 `git push`
 
 
-`git tag -a 1.0.0 -m "Version 1.0.0"`
+`git tag -a 1.0.2 -m "Version 1.0.2"`
 
-`git push origin 1.0.0`
+`git push origin 1.0.2`
 
 
-`mvn versions:set -DnewVersion=1.0.1-SNAPSHOT -DprocessAllModules -DgenerateBackupPoms=false`
+`mvn versions:set -DnewVersion=1.0.3-SNAPSHOT -DprocessAllModules -DgenerateBackupPoms=false`
 
 `git add .`
 
@@ -51,15 +51,15 @@ If, for any reason (and there can be quite a lot), the release plugin fails, the
 `git push`
 
 
-`git checkout 1.0.0`
+`git checkout 1.0.2`
 
 `mvn clean deploy`
 
 If the release fails in the middle of the process, here are the way to remove a tag (locally and remotely):
 
-`git tag -d 1.0.0`
+`git tag -d 1.0.2`
 
-`git push origin :refs/tags/1.0.0`
+`git push origin :refs/tags/1.0.2`
 
 
 
