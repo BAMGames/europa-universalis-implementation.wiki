@@ -20,9 +20,9 @@ To release the project, you need to have a public key recognized by github.
 If you have not, please see [Github documentation](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 Once it is done, you can release the project using the maven release plugin as follows:
 
-`mvn release:prepare -DreleaseVersion=1.0.0 -Dtag=1.0.0 -DdevelopmentVersion=1.0.1-SNAPSHOT`
+`mvn release:prepare -DreleaseVersion=1.0.0 -Dtag=1.0.0 -DdevelopmentVersion=1.0.1-SNAPSHOT -Pclient-full`
 
-`mvn release:perform`
+`mvn release:perform -Pclient-full`
 
 If, for any reason (and there can be quite a lot), the release plugin fails, then process with the manual release:
 
@@ -53,7 +53,7 @@ If, for any reason (and there can be quite a lot), the release plugin fails, the
 
 `git checkout 1.0.2`
 
-`mvn clean deploy`
+`mvn clean deploy -Pclient-full`
 
 If the release fails in the middle of the process, here are the way to remove a tag (locally and remotely):
 
