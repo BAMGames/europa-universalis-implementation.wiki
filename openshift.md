@@ -30,3 +30,4 @@ Update the application
 
 To update the application, just put the new war in the europa-universalis-configuration git project and push it.
 Then start a build on the build configuration eu-bg.
+Or add a webhook to the europa-universalis-configuration to trigger the openshift build.
